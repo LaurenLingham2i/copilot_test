@@ -1,0 +1,25 @@
+{
+  "name": "copilot_test_050326",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "cypress run --headless",
+    "serve": "http-server -p 3000"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LaurenLingham2i/copilot_test.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/LaurenLingham2i/copilot_test/issues"
+  },
+  "homepage": "https://github.com/LaurenLingham2i/copilot_test#readme",
+  "description": "",
+  "devDependencies": {
+    "cypress": "^14.5.4",
+    "http-server": "^14.1.1"
+  }
+}
